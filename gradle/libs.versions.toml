@@ -1,7 +1,7 @@
 [versions]
 clikt = "5.2.1"
 detekt = "2.0.0-alpha.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 rng = "1.7"
 
 [libraries]
